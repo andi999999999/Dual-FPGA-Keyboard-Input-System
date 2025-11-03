@@ -1,0 +1,2 @@
+# ENGN4213 FPGA Project
+Load both projects onto separate FPGAs. DSM_project is for Keyboard Input (Student 1), while engn4213_fpga_project is for Polybius Input (Student 2). For joint mode, connect a PMOD Cable from JC on the Polybius board to JA on the Keyboard board.

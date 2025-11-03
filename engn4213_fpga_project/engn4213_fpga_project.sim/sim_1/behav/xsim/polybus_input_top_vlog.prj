@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/clock_divider_hb.v" \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/debouncer.v" \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/led_driver.v" \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/polybus_input_FSM.v" \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/spot.v" \
+"../../../../engn4213_fpga_project.srcs/sources_1/new/polybus_input_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

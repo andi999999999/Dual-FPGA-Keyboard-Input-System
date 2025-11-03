@@ -1,0 +1,4 @@
+ERROR: Exception caught trying to open file C:\Users\andib\Vivado\Assignment\DSM_project\DSM_project.runs\synth_1/runme.log
+	Exception name: Error
+	Exception error code: 70
+	Exception message: Erlaubnis verweigert.

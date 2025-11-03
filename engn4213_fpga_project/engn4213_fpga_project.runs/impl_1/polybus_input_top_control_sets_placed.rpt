@@ -1,0 +1,98 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Fri May  2 21:00:22 2025
+| Host         : BlackNickel running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file polybus_input_top_control_sets_placed.rpt
+| Design       : polybus_input_top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    20 |
+|    Minimum number of control sets                        |    20 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    69 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    20 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     7 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     8 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              61 |           24 |
+| No           | No                    | Yes                    |              33 |           15 |
+| No           | Yes                   | No                     |             104 |           30 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |              52 |           16 |
+| Yes          | Yes                   | No                     |              25 |            7 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-------------------------------------------------------------------+--------------------------------------------------+-------------------------------------------------+------------------+----------------+--------------+
+|                            Clock Signal                           |                   Enable Signal                  |                 Set/Reset Signal                | Slice Load Count | Bel Load Count | Bels / Slice |
++-------------------------------------------------------------------+--------------------------------------------------+-------------------------------------------------+------------------+----------------+--------------+
+|  sender/start_pin_reg                                             |                                                  |                                                 |                1 |              1 |         1.00 |
+|  encrypted_word_input_fsm/FSM_sequential_nextstate_reg[2]_i_2_n_0 |                                                  |                                                 |                2 |              3 |         1.50 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  CLK100MHZ_IBUF_BUFG                                              | encrypted_word_input_fsm/output_word[14]_i_1_n_0 | encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  CLK100MHZ_IBUF_BUFG                                              | encrypted_word_input_fsm/output_word[19]_i_1_n_0 | encrypted_word_input_fsm/SR[0]                  |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG                                              | encrypted_word_input_fsm/output_word[9]_i_1_n_0  | encrypted_word_input_fsm/SR[0]                  |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG                                              | encrypted_word_input_fsm/output_word[4]_i_1_n_0  | encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  CLK100MHZ_IBUF_BUFG                                              | encrypted_word_receiver/input_letter0            | encrypted_word_receiver/input_letter[4]_i_1_n_0 |                1 |              5 |         5.00 |
+| ~btnU_sync_BUFG                                                   |                                                  | btnU_sync_BUFG                                  |                2 |              5 |         2.50 |
+|  sender/JC_OBUF[0]                                                |                                                  | btnU_sync_BUFG                                  |                3 |              6 |         2.00 |
+|  encrypted_word_receiver/nextstate                                |                                                  |                                                 |                2 |              7 |         3.50 |
+|  led_reg_reg[13]_i_2_n_0                                          |                                                  |                                                 |                7 |             14 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | driver/heart/counter[0]_i_1__0_n_0              |                5 |             17 |         3.40 |
+|  sender/JC_OBUF[0]                                                | encrypted_word_input_fsm/E[0]                    | btnU_sync_BUFG                                  |                8 |             20 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | btnC_debouncer/heart/counter[0]_i_1__1_n_0      |                5 |             20 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | btnL_debouncer/heart/counter[0]_i_1__3_n_0      |                5 |             20 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | btnR_debouncer/heart/counter[0]_i_1__2_n_0      |                5 |             20 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG                                              | input_FSM/since_cntr[0]_i_1_n_0                  | btnC_debouncer/btnC_spot                        |                8 |             32 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  |                                                 |               12 |             36 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG                                              |                                                  | btnU_sync_BUFG                                  |               19 |             44 |         2.32 |
++-------------------------------------------------------------------+--------------------------------------------------+-------------------------------------------------+------------------+----------------+--------------+
+
+

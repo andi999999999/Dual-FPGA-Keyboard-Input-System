@@ -1,0 +1,415 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri May  2 20:59:34 2025
+# Process ID         : 19820
+# Current directory  : C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.runs/synth_1
+# Command line       : vivado.exe -log polybus_input_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source polybus_input_top.tcl
+# Log file           : C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.runs/synth_1/polybus_input_top.vds
+# Journal file       : C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.runs/synth_1\vivado.jou
+# Running On         : BlackNickel
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 9 7950X3D 16-Core Processor          
+# CPU Frequency      : 4192 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 68344 MB
+# Swap memory        : 68719 MB
+# Total Virtual      : 137064 MB
+# Available Virtual  : 101376 MB
+#-----------------------------------------------------------
+source polybus_input_top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/utils_1/imports/synth_1/polybus_input_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/utils_1/imports/synth_1/polybus_input_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top polybus_input_top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 36872
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 955.449 ; gain = 467.773
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'polybus_input_top' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_input_top.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/debouncer.v:23]
+INFO: [Synth 8-6157] synthesizing module 'clockDividerHB' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/clock_divider_hb.v:22]
+	Parameter THRESHOLD bound to: 1000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clockDividerHB' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/clock_divider_hb.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/debouncer.v:23]
+INFO: [Synth 8-6157] synthesizing module 'spot' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/spot.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'spot' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/spot.v:23]
+INFO: [Synth 8-6157] synthesizing module 'synchronizer' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/synchronizer.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'synchronizer' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/synchronizer.v:23]
+INFO: [Synth 8-6157] synthesizing module 'polybus_input_FSM' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_input_FSM.v:23]
+INFO: [Synth 8-6157] synthesizing module 'polybus_coord_decoder' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_coord_decoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'polybus_coord_decoder' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_coord_decoder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ssd_numeral_symbol_decoder' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/ssd_number_symbol_decoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ssd_numeral_symbol_decoder' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/ssd_number_symbol_decoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'polybus_input_FSM' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_input_FSM.v:23]
+INFO: [Synth 8-6157] synthesizing module 'polybus_encryption_fsm' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_encryption_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'polybus_letter_encryptor' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_letter_encryptor.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'polybus_letter_encryptor' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_letter_encryptor.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'polybus_encryption_fsm' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_encryption_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ps2_edge_detector' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/ps2_edge_detector.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'ps2_edge_detector' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/ps2_edge_detector.v:26]
+INFO: [Synth 8-6157] synthesizing module 'receiver_fsm_board_communication' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:25]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:43]
+INFO: [Synth 8-6155] done synthesizing module 'receiver_fsm_board_communication' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:25]
+INFO: [Synth 8-6157] synthesizing module 'word_input_fsm' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:23]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:40]
+INFO: [Synth 8-6155] done synthesizing module 'word_input_fsm' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'joint_word_encoder' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/joint_word_encoder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'joint_enc_encoder' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/joint_enc_encoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'joint_enc_encoder' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/joint_enc_encoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'joint_word_encoder' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/joint_word_encoder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'sender_fsm_board_communication' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/sender_fsm_board_communication.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'sender_fsm_board_communication' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/sender_fsm_board_communication.v:23]
+INFO: [Synth 8-6157] synthesizing module 'led_driver' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/led_driver.v:23]
+INFO: [Synth 8-6157] synthesizing module 'clockDividerHB__parameterized0' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/clock_divider_hb.v:22]
+	Parameter THRESHOLD bound to: 100000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clockDividerHB__parameterized0' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/clock_divider_hb.v:22]
+INFO: [Synth 8-226] default block is never used [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/led_driver.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'led_driver' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/led_driver.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'polybus_input_top' (0#1) [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_input_top.v:23]
+WARNING: [Synth 8-3848] Net led in module/entity receiver_fsm_board_communication does not have driver. [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:29]
+WARNING: [Synth 8-7129] Port led[7] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[6] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[5] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[4] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[3] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[2] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[1] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[0] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port JC[3] in module polybus_input_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port JC_I[3] in module polybus_input_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1065.188 ; gain = 577.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1065.188 ; gain = 577.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1065.188 ; gain = 577.512
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1065.188 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/constrs_1/imports/04_Master_constraint_files/Basys3_Master.xdc]
+Finished Parsing XDC File [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/constrs_1/imports/04_Master_constraint_files/Basys3_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/constrs_1/imports/04_Master_constraint_files/Basys3_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/polybus_input_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/polybus_input_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1116.695 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1116.695 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1116.695 ; gain = 629.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1116.695 ; gain = 629.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1116.695 ; gain = 629.020
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'polybus_input_FSM'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'polybus_encryption_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'receiver_fsm_board_communication'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'word_input_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'sender_fsm_board_communication'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                     ROW |                             0001 |                               00
+                     COL |                             0010 |                               01
+                     ERR |                             0100 |                               10
+                     DIS |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'polybus_input_FSM'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                     ONE |                               00 |                               00
+                     TWO |                               01 |                               01
+                   THREE |                               10 |                               10
+                    FOUR |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'polybus_encryption_fsm'
+WARNING: [Synth 8-327] inferring latch for variable 'symbol_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:111]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:45]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:45]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   DATA0 |                          0000010 |                              001
+                   DATA1 |                          1000000 |                              011
+                   DATA2 |                          0100000 |                              010
+                   DATA3 |                          0010000 |                              110
+                   DATA4 |                          0001000 |                              111
+                    SAVE |                          0000100 |                              101
+                   CLEAR |                          0000001 |                              000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'receiver_fsm_board_communication'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/receiver_fsm_board_communication.v:45]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:42]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:42]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                 LETTER1 |                              001 |                              001
+                 LETTER2 |                              010 |                              011
+                 LETTER3 |                              011 |                              010
+                 LETTER4 |                              100 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'word_input_fsm'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_nextstate_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/imports/new/word_input_fsm.v:42]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                                0 |                               00
+               SEND_DATA |                                1 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'sequential' in module 'sender_fsm_board_communication'
+WARNING: [Synth 8-327] inferring latch for variable 'start_pin_reg_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/sender_fsm_board_communication.v:50]
+WARNING: [Synth 8-327] inferring latch for variable 'led_reg_reg' [C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.srcs/sources_1/new/polybus_input_top.v:60]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1116.695 ; gain = 629.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 13    
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               64 Bit    Registers := 1     
+	               20 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 20    
++---Muxes : 
+	   2 Input   20 Bit        Muxes := 2     
+	   5 Input   20 Bit        Muxes := 1     
+	   4 Input   20 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   7 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 6     
+	   5 Input    5 Bit        Muxes := 5     
+	   7 Input    5 Bit        Muxes := 4     
+	   2 Input    5 Bit        Muxes := 26    
+	   6 Input    5 Bit        Muxes := 2     
+	   4 Input    5 Bit        Muxes := 2     
+	   4 Input    4 Bit        Muxes := 12    
+	   2 Input    4 Bit        Muxes := 7     
+	   5 Input    3 Bit        Muxes := 7     
+	   4 Input    3 Bit        Muxes := 7     
+	   3 Input    3 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 21    
+	   6 Input    3 Bit        Muxes := 8     
+	   7 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 9     
+	   3 Input    1 Bit        Muxes := 2     
+	   7 Input    1 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port led[7] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[6] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[5] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[4] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[3] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[2] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[1] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port led[0] in module receiver_fsm_board_communication is either unconnected or has no load
+WARNING: [Synth 8-7129] Port JC[3] in module polybus_input_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port JC_I[3] in module polybus_input_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1161.148 ; gain = 673.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|led_driver  | seg        | 32x7          | LUT            | 
+|led_driver  | seg        | 32x7          | LUT            | 
++------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1258.234 ; gain = 770.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1329.008 ; gain = 841.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1329.008 ; gain = 841.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     2|
+|2     |CARRY4 |    31|
+|3     |LUT1   |    15|
+|4     |LUT2   |    96|
+|5     |LUT3   |    36|
+|6     |LUT4   |    67|
+|7     |LUT5   |    57|
+|8     |LUT6   |   150|
+|9     |FDCE   |    84|
+|10    |FDPE   |     1|
+|11    |FDRE   |   157|
+|12    |FDSE   |     1|
+|13    |LD     |    25|
+|14    |LDC    |     5|
+|15    |IBUF   |    14|
+|16    |OBUF   |    30|
+|17    |OBUFT  |     1|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 20 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 1499.594 ; gain = 960.410
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1499.594 ; gain = 1011.918
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1508.777 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 61 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 5 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1512.422 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 30 instances were transformed.
+  LD => LDCE: 25 instances
+  LDC => LDCE (inverted pins: G): 5 instances
+
+Synth Design complete | Checksum: d4f6c8f4
+INFO: [Common 17-83] Releasing license: Synthesis
+70 Infos, 31 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1512.422 ; gain = 1216.875
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1512.422 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Jasper/engn4213-fpga-project/engn4213_fpga_project/engn4213_fpga_project.runs/synth_1/polybus_input_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file polybus_input_top_utilization_synth.rpt -pb polybus_input_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri May  2 20:59:59 2025...

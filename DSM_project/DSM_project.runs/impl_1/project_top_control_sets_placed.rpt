@@ -1,0 +1,118 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Sun May  4 13:17:57 2025
+| Host         : Book5-Pro-von-Andreas running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file project_top_control_sets_placed.rpt
+| Design       : project_top
+| Device       : xc7a35ti
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    40 |
+|    Minimum number of control sets                        |    40 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   162 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    40 |
+| >= 0 to < 4        |     7 |
+| >= 4 to < 6        |    11 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    17 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              56 |           29 |
+| No           | No                    | Yes                    |              17 |            6 |
+| No           | Yes                   | No                     |             146 |           49 |
+| Yes          | No                    | No                     |               2 |            2 |
+| Yes          | No                    | Yes                    |              20 |            5 |
+| Yes          | Yes                   | No                     |             245 |           71 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------------------------------------------------------------+--------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+|                                 Clock Signal                                 |                   Enable Signal                  |                     Set/Reset Signal                    | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------------------------------------------------------------------+--------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+|  led_reg[15]_i_2_n_0                                                         |                                                  |                                                         |                1 |              1 |         1.00 |
+|  level_3/word_sender/start_pin_reg                                           |                                                  |                                                         |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                                                               | level_3/manager/save_mode_i_1_n_0                | button_edit_IBUF                                        |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                                                               | button_forward_deb/clockDiv/E[0]                 |                                                         |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                                                               | button_back_deb/clockDiv/E[0]                    |                                                         |                1 |              1 |         1.00 |
+|  level_3/encrypted_word_input_fsm/FSM_sequential_nextstate_reg[2]_i_2__0_n_0 |                                                  |                                                         |                2 |              3 |         1.50 |
+|  level_3/keyboard_word_input_fsm/FSM_sequential_nextstate_reg[2]_i_2_n_0     |                                                  |                                                         |                1 |              3 |         3.00 |
+|  clk_IBUF_BUFG                                                               | level_3/encrypted_word_input_fsm/output_word[15] | level_3/encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | level_3/encrypted_word_input_fsm/output_word[0]  | level_3/encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | level_3/encrypted_word_input_fsm/output_word[5]  | level_3/encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | level_3/encrypted_word_input_fsm/output_word[10] | level_3/encrypted_word_input_fsm/SR[0]                  |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | fsm/clockDiv/E[0]                                | fsm/clockDiv/SR[0]                                      |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               |                                                  | level_3/encrypted_word_input_fsm/SR[0]                  |                3 |              5 |         1.67 |
+|  clk_IBUF_BUFG                                                               | fsm/clockDiv/E[1]                                | fsm/clockDiv/SR[0]                                      |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | fsm/clockDiv/E[2]                                | fsm/clockDiv/SR[0]                                      |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | fsm/clockDiv/E[3]                                | fsm/clockDiv/SR[0]                                      |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | fsm/clockDiv/auto_update_switch[0]               | reset_IBUF                                              |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG                                                               | level_3/encrypted_word_receiver/input_letter0    | level_3/encrypted_word_receiver/input_letter[4]_i_1_n_0 |                2 |              5 |         2.50 |
+|  level_3/word_sender/CLK                                                     |                                                  | reset_IBUF                                              |                2 |              6 |         3.00 |
+|  level_3/encrypted_word_receiver/nextstate                                   |                                                  |                                                         |                2 |              7 |         3.50 |
+|  level_1/level_3_switch                                                      |                                                  |                                                         |                5 |              8 |         1.60 |
+|  clk_IBUF_BUFG                                                               | det/ps2_falling_edge                             | fsm/clockDiv/reset[0]                                   |                6 |             10 |         1.67 |
+|  fsm/nextstate                                                               |                                                  |                                                         |                4 |             11 |         2.75 |
+|  clk_IBUF_BUFG                                                               |                                                  | driver/heart/counter[0]_i_1_n_0                         |                5 |             17 |         3.40 |
+|  level_3/word_sender/CLK                                                     | level_3/word_sender/buffer[19]_i_1_n_0           | reset_IBUF                                              |                5 |             20 |         4.00 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[0]_3[0]        | reset_IBUF                                              |                7 |             20 |         2.86 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[0]_1[0]        | reset_IBUF                                              |                3 |             20 |         6.67 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[1]_1[0]        | reset_IBUF                                              |                3 |             20 |         6.67 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[0]_4[0]        | reset_IBUF                                              |                9 |             20 |         2.22 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[0]_2[0]        | reset_IBUF                                              |                7 |             20 |         2.86 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[2]_2[0]        | reset_IBUF                                              |                7 |             20 |         2.86 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/word_index_reg[2]_1[0]        | reset_IBUF                                              |                6 |             20 |         3.33 |
+|  clk_IBUF_BUFG                                                               | level_3/controller/E[0]                          | reset_IBUF                                              |                5 |             20 |         4.00 |
+|  clk_IBUF_BUFG                                                               |                                                  | button_back_deb/clockDiv/counter[0]_i_1__4_n_0          |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG                                                               |                                                  | button_forward_deb/clockDiv/counter[0]_i_1__3_n_0       |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG                                                               |                                                  |                                                         |               13 |             22 |         1.69 |
+|  clk_IBUF_BUFG                                                               | fsm/enable_reg_n_0                               | fsm/clockDiv/counter[0]_i_1__0_n_0                      |                6 |             24 |         4.00 |
+|  clk_IBUF_BUFG                                                               |                                                  | level_3/controller/clockDiv1Hz/counter[0]_i_1__2_n_0    |                7 |             26 |         3.71 |
+|  clk_IBUF_BUFG                                                               |                                                  | level_2/controller/clockDiv1Hz/counter[0]_i_1__1_n_0    |                7 |             26 |         3.71 |
+|  clk_IBUF_BUFG                                                               |                                                  | reset_IBUF                                              |               19 |             41 |         2.16 |
++------------------------------------------------------------------------------+--------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+
+
